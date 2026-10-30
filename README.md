@@ -56,7 +56,7 @@ line and are not afraid of voiding your already expired warranty.
 ## PDFs
 
 * [User Guide](PDF/Aerohive-AP330-AP350-UserGuide-Rev1-2102995.pdf)
-* [Internal Photos](Internal-Photos-1498790.pdf)
+* [Internal Photos](PDF/Internal-Photos-1498790.pdf)
 * [Datasheet 1](PDF/Aerohive-Datasheet-AP330.1.pdf)
 * [Datasheet 2](PDF/Aerohive-Datasheet-AP330.2.pdf)
 * [Quickstart](PDF/AP330-350-QuickStart-330050-04.pdf)
